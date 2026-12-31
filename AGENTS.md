@@ -2,6 +2,8 @@
 
 各プロジェクトは独立している。[ルートの目次](README.md)から対象を選び、その場所までの `AGENTS.md` と `CLAUDE.md`、対象の README と設定ファイルを確認する。作業前後に Git の状態と差分を確認し、並行作業と個人用ファイルを保つ。
 
+ルートや各区分の README、GitHub の About を更新するときは、[表記と掲載範囲のルール](.agents/rules/documentation.md) を確認する。
+
 ## Agent Workflows
 
 - 設計の優先順位は [nwiizo-design-principles](skills/nwiizo-design-principles/SKILL.md)、全体と各部の成功条件は [nwiizo-project-goals](skills/nwiizo-project-goals/SKILL.md)、新しい案と現状の比較は [nwiizo-empirical-research](skills/nwiizo-empirical-research/SKILL.md) を参照する。
