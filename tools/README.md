@@ -5,4 +5,4 @@
 | プロジェクト | 用途 |
 | --- | --- |
 
-[追加方法](../README.md#adding-a-project) · [2026年のツール](https://github.com/nwiizo/workspace_2026/tree/main/tools)
+[追加方法](../README.md#adding-a-project)

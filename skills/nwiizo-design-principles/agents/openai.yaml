@@ -1,0 +1,4 @@
+interface:
+  display_name: "Nwiizo Design Principles"
+  short_description: "設計の判断で何を優先するか、理由と例外を添えて再利用できる原則にする"
+  default_prompt: "$nwiizo-design-principles で、CI の待ち時間と検査の網羅性が衝突するときの判断原則を整理してください。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Nwiizo Empirical Research"
+  short_description: "新しい案を自分の原則やスキルと照合し、現状との比較で採否を判断する"
+  default_prompt: "$nwiizo-empirical-research で、CI の並列度を上げれば利用者に修正が早く届くか、現状と比べて調べてください。"

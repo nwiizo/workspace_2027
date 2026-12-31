@@ -5,4 +5,4 @@
 | プロジェクト | 大会・問題集 |
 | --- | --- |
 
-[追加方法](../README.md#adding-a-project) · [2026年の記録](https://github.com/nwiizo/workspace_2026/tree/main/contests)
+[追加方法](../README.md#adding-a-project)

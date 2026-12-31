@@ -1,0 +1,4 @@
+interface:
+  display_name: "Nwiizo Project Goals"
+  short_description: "利用者が確認できる成果から、プロジェクト全体と各部の成功条件を決める"
+  default_prompt: "$nwiizo-project-goals で、スキルを追加してから実際に使えるまでの成功条件と測り方を決めてください。"

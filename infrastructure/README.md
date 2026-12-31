@@ -5,4 +5,4 @@
 | プロジェクト | 検証内容 |
 | --- | --- |
 
-[追加方法](../README.md#adding-a-project) · [2026年の検証環境](https://github.com/nwiizo/workspace_2026/tree/main/infrastructure)
+[追加方法](../README.md#adding-a-project)
