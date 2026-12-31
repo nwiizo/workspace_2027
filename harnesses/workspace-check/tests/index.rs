@@ -62,9 +62,36 @@ fn reads_the_staged_index_even_if_working_copy_differs() -> io::Result<()> {
 }
 
 #[test]
+fn only_an_empty_blog_placeholder_can_be_shared() -> io::Result<()> {
+    let repo = Fixture::new("placeholder")?;
+    fs::write(
+        repo.0.join(".gitignore"),
+        include_str!("../../../.gitignore"),
+    )?;
+    fs::create_dir_all(repo.0.join("blogs/contents"))?;
+    fs::write(repo.0.join("blogs/README.md"), "local")?;
+    fs::write(repo.0.join("blogs/contents/draft.md"), "draft")?;
+    let marker = repo.0.join("blogs/.gitkeep");
+    fs::write(&marker, "")?;
+    repo.git(&["add", ".gitignore", "blogs"])?;
+    let tracked = repo.run("git", &["ls-files", "blogs"])?;
+    assert_eq!(tracked.stdout, b"blogs/.gitkeep\n");
+    fs::write(&marker, "private text")?;
+    repo.check(0)?;
+    repo.git(&["add", "blogs/.gitkeep"])?;
+    fs::write(&marker, "")?;
+    let errors = repo.check(1)?;
+    assert!(errors.contains(".gitkeep") && !errors.contains("private text"));
+    Ok(())
+}
+
+#[test]
 fn private_paths_are_rejected_without_disclosing_names() -> io::Result<()> {
     let repo = Fixture::new("privacy")?;
-    fs::write(repo.0.join(".gitignore"), "/blogs/\n.env\n")?;
+    fs::write(
+        repo.0.join(".gitignore"),
+        include_str!("../../../.gitignore"),
+    )?;
     fs::create_dir(repo.0.join("blogs"))?;
     fs::write(repo.0.join("blogs/confidential.md"), "private text")?;
     fs::write(repo.0.join(".env"), "")?;

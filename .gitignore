@@ -1,5 +1,6 @@
 # Local writing workspace and private contest material
-/blogs/
+/blogs/*
+!/blogs/.gitkeep
 **/cfp/*.md
 !**/cfp/README.md
 !**/cfp/AGENTS.md

@@ -2,6 +2,8 @@ use std::collections::BTreeSet;
 use std::io;
 use std::process::{Command, ExitCode};
 
+const BLOG_PLACEHOLDER: &str = "blogs/.gitkeep";
+
 fn git(args: &[&str]) -> io::Result<String> {
     let output = Command::new("git").args(args).output()?;
     if !output.status.success() {
@@ -62,12 +64,15 @@ fn check_index(files: &str, area: &str, readme: &str) -> BTreeSet<String> {
 
 fn main() -> io::Result<ExitCode> {
     let files = git(&["ls-files", "-z", "--full-name", "--", ":/"])?;
+    let paths: BTreeSet<_> = files.split_terminator('\0').collect();
     let mut issues = BTreeSet::new();
-    if files
-        .split_terminator('\0')
-        .any(|path| path.starts_with("blogs/"))
+    if paths
+        .iter()
+        .any(|&path| path.starts_with("blogs/") && path != BLOG_PLACEHOLDER)
+        || (paths.contains(BLOG_PLACEHOLDER)
+            && git(&["cat-file", "-s", &format!(":{BLOG_PLACEHOLDER}")])?.trim() != "0")
     {
-        issues.insert("原稿用のディレクトリが Git の管理対象に入っています".to_owned());
+        issues.insert("blogs/ で追跡できるのは空の .gitkeep だけです".to_owned());
     }
     let ignored = git(&[
         "ls-files",
@@ -85,7 +90,6 @@ fn main() -> io::Result<ExitCode> {
         issues.insert(format!("除外設定と追跡ファイルが重複しています。{path}"));
     }
     let areas = directories(&files, "");
-    let paths: BTreeSet<_> = files.split_terminator('\0').collect();
     issues.extend(check_index(&files, "", &git(&["show", ":README.md"])?));
     for area in &areas {
         let path = format!("{area}/README.md");
