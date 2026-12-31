@@ -1,0 +1,55 @@
+# Local writing workspace and private contest material
+/blogs/
+**/cfp/*.md
+!**/cfp/README.md
+!**/cfp/AGENTS.md
+!**/cfp/CLAUDE.md
+flag.txt
+flags.txt
+credentials.txt
+secrets.txt
+
+# Local settings and runtime state
+.env
+.env.*
+!.env.example
+!.env.sample
+*.pem
+*.key
+*.token
+*.log
+.DS_Store
+Icon[[:cntrl:]]
+*.swp
+*.swo
+**/.claude/settings.local.json
+**/.claude/.cc-writes/
+**/.claude/worktrees/
+**/.claude/logs/
+**/.codex/config.toml
+.playwright-mcp/
+.yomiyasu/
+
+# Build outputs and dependencies. Keep lockfiles with each project.
+target/
+node_modules/
+dist/
+.next/
+*.tsbuildinfo
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+coverage/
+playwright-report/
+test-results/
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+*.tfvars
+*.tfvars.json

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Add Workspace Project"
+  short_description: "workspace_2027 の置き場所を選び、目次と Git の追跡対象を照合する"
+  default_prompt: "$add-workspace-project を使って、この実験を workspace_2027 に追加してください。"

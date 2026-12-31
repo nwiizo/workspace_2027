@@ -1,0 +1,4 @@
+interface:
+  display_name: "Evaluate Agent Change"
+  short_description: "エージェントやスキルの失敗例から評価ケースを作り、変更前後を比較する"
+  default_prompt: "$evaluate-agent-change で、プロジェクト追加スキルの変更が登録漏れを防ぐか調べてください。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Define Agent Task"
+  short_description: "エージェントに任せる範囲と完了条件を、検証できる形でまとめる"
+  default_prompt: "$define-agent-task で、目次検査にスキルの入口の確認を加える作業を整理してください。"
