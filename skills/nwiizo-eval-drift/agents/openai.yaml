@@ -1,0 +1,4 @@
+interface:
+  display_name: "Nwiizo Eval Drift"
+  short_description: "本番評価の変動を利用状況、応答の品質、採点基準の変化に切り分ける"
+  default_prompt: "$nwiizo-eval-drift で、本番の採点だけが下がった理由を切り分けてください。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Nwiizo Tool Eval"
+  short_description: "ツール選択、引数、実行結果と副作用を照合し、エージェントの完了報告を検証する"
+  default_prompt: "$nwiizo-tool-eval で、ツールの成功と利用者への完了報告が一致するか確かめてください。"

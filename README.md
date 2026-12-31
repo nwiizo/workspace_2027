@@ -15,7 +15,7 @@ This is where I build tools, run experiments, and test ideas in 2027. Each proje
 
 ## AI and Automation
 
-I use [Nwiizo Skills](skills/README.md#nwiizo-skills) to weigh design trade-offs, define success for a project and its subsystems, and test new ideas against current practice.
+Choose a [Nwiizo Skill](skills/README.md#nwiizo-skills) for the decision at hand. You can trace a delivery delay, decide where to draw a system boundary, check whether an old API can be retired, or test how well an automated judge catches errors.
 
 Start with [Agent Tasks](docs/agent-tasks/README.md) to define the scope of a task and its acceptance criteria. [Evaluations](docs/evaluations/README.md) shows how to reproduce a failure and check whether a change fixes it.
 

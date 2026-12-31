@@ -1,0 +1,4 @@
+interface:
+  display_name: "Nwiizo Replacement Check"
+  short_description: "既存の実装を作り直しても保つべき振る舞いを特定し、新旧を同じ条件で検証する"
+  default_prompt: "$nwiizo-replacement-check で、料金計算を別の実装に置き換えても利用者との約束を守れるか調べてください。"

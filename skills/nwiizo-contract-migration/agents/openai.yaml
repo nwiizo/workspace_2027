@@ -1,0 +1,4 @@
+interface:
+  display_name: "Nwiizo Contract Migration"
+  short_description: "新旧の利用者が混在する期間に合わせてAPIやデータ形式の移行順を決める"
+  default_prompt: "$nwiizo-contract-migration で、既存の利用者を保ちながら日時の形式を変える順序を決めてください。"

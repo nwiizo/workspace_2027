@@ -1,0 +1,4 @@
+interface:
+  display_name: "Nwiizo Agent Loop"
+  short_description: "エージェントが修正と検証を繰り返せる範囲と、停止して判断を返す条件を決める"
+  default_prompt: "$nwiizo-agent-loop で、テストの失敗を自動修正するときの検証方法、再試行の上限、再開条件を設計してください。"

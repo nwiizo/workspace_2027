@@ -1,0 +1,4 @@
+interface:
+  display_name: "Nwiizo Parallel Work"
+  short_description: "並行作業の依存関係と共有箇所を整理し、分担、着手順、統合方法を決める"
+  default_prompt: "$nwiizo-parallel-work で、複数の変更を同時に進められる範囲と統合順を設計してください。"

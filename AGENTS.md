@@ -6,6 +6,7 @@
 
 ## Agent Workflows
 
+- 開発の遅れ、設計の境界、移行、性能調査、エージェントの実行や評価では、[Nwiizo Skills](skills/README.md#nwiizo-skills) から今回の判断に合う手順を選ぶ。
 - 設計の優先順位は [nwiizo-design-principles](skills/nwiizo-design-principles/SKILL.md)、全体と各部の成功条件は [nwiizo-project-goals](skills/nwiizo-project-goals/SKILL.md)、新しい案と現状の比較は [nwiizo-empirical-research](skills/nwiizo-empirical-research/SKILL.md) を参照する。
 - 作業範囲や完了条件を決めるときは [define-agent-task](skills/define-agent-task/SKILL.md) を参照する。
 - プロジェクトを追加・移動するときは [add-workspace-project](skills/add-workspace-project/SKILL.md) で目次と登録先を確認する。

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Nwiizo Root Cause"
+  short_description: "発生条件と反例から不具合の原因候補を検証し、再発防止策を絞る"
+  default_prompt: "$nwiizo-root-cause で、週末だけ同期が遅れる原因候補と見分け方を整理してください。"

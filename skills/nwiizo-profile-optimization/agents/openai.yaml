@@ -1,0 +1,4 @@
+interface:
+  display_name: "Nwiizo Profile Optimization"
+  short_description: "CPUプロファイルから削減余地と副作用を見積もり、検証する候補を選ぶ"
+  default_prompt: "$nwiizo-profile-optimization で、このプロファイルから次に試す改善を、削減余地と副作用を添えて提案してください。"

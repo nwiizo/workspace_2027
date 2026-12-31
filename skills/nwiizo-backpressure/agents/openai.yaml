@@ -1,0 +1,4 @@
+interface:
+  display_name: "Nwiizo Backpressure"
+  short_description: "到着量と処理能力からキューの滞留を見積もり、過負荷を抑える場所を選ぶ"
+  default_prompt: "$nwiizo-backpressure で、ピーク時の滞留と解消時間、受付を制限する条件を調べてください。"

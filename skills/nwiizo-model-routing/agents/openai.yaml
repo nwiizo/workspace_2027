@@ -1,0 +1,4 @@
+interface:
+  display_name: "Nwiizo Model Routing"
+  short_description: "品質と費用の実測から、軽量モデルと上位モデルの振り分け条件を決める"
+  default_prompt: "$nwiizo-model-routing で、難しい相談だけを上位モデルに回す案を評価してください。"

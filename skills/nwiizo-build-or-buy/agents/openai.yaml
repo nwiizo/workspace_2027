@@ -1,0 +1,4 @@
+interface:
+  display_name: "Nwiizo Build or Buy"
+  short_description: "利用者の目的と依存関係から、内製する部分と既存の手段で足りる部分を分ける"
+  default_prompt: "$nwiizo-build-or-buy で、配送予定日を知らせる仕組みのうち、どこを内製し、何を既存の手段で賄えるか整理してください。"

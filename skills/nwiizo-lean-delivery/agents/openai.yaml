@@ -1,0 +1,4 @@
+interface:
+  display_name: "Nwiizo Lean Delivery"
+  short_description: "変更が利用者に届くまでの待ちや手戻りをたどり、次に試す改善を一つ選ぶ"
+  default_prompt: "$nwiizo-lean-delivery で、実装は早く終わるのにリリースが遅れる理由を直近の変更から調べ、次に試す改善を提案してください。"

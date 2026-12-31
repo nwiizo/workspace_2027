@@ -1,0 +1,4 @@
+interface:
+  display_name: "Nwiizo Team Interactions"
+  short_description: "チーム間の依頼を調べ、共同作業、技術支援、サービス提供の使い分けを決める"
+  default_prompt: "$nwiizo-team-interactions で、基盤チームへの依頼のうち自分たちで済ませられるものを選んでください。"

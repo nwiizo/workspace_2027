@@ -1,0 +1,4 @@
+interface:
+  display_name: "Nwiizo Knowledge Transfer"
+  short_description: "一人に集中した知識を見つけ、別の担当者が自力で判断できる引き継ぎを設計する"
+  default_prompt: "$nwiizo-knowledge-transfer で、新しい担当者が次回の配布を主導できるか確かめる演習を作ってください。"

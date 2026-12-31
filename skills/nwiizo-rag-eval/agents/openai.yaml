@@ -1,0 +1,4 @@
+interface:
+  display_name: "Nwiizo RAG Eval"
+  short_description: "検索、並べ替え、回答に使う資料と生成結果を分けてRAGの品質を測る"
+  default_prompt: "$nwiizo-rag-eval で、正しい規約があるのに回答を誤る原因を切り分けてください。"

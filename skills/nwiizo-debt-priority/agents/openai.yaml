@@ -1,0 +1,4 @@
+interface:
+  display_name: "Nwiizo Debt Priority"
+  short_description: "技術的負債が変更のたびに生む負担を比べ、先に直す箇所を選ぶ"
+  default_prompt: "$nwiizo-debt-priority で、頻繁に触るコードと難解なコードのどちらから改善するか判断してください。"

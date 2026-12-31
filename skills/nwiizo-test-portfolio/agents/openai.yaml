@@ -1,0 +1,4 @@
+interface:
+  display_name: "Nwiizo Test Portfolio"
+  short_description: "防ぎたい失敗からテストの層を選び、重複や不安定な検査の扱いを決める"
+  default_prompt: "$nwiizo-test-portfolio で、CIを軽くしても検出力を落とさずに済むテストを選んでください。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Nwiizo Performance Regression"
+  short_description: "遅延や処理量の悪化を比較群と配布履歴で切り分け、回復を確かめる"
+  default_prompt: "$nwiizo-performance-regression で、遅延が増えた時点と対象を絞り、仮説を反証する比較と回復を確かめる条件を示してください。"

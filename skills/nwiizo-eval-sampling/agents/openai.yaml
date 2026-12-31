@@ -1,0 +1,4 @@
+interface:
+  display_name: "Nwiizo Eval Sampling"
+  short_description: "限られた人手で失敗の発見と発生率の推定を両立できる評価用の標本を選ぶ"
+  default_prompt: "$nwiizo-eval-sampling で、毎週人が確認する会話をどう選べばよいか設計してください。"

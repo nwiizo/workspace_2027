@@ -1,0 +1,4 @@
+interface:
+  display_name: "Nwiizo Domain Events"
+  short_description: "業務で起きた出来事を並べ、状態の遷移と同時に守る業務ルールを明らかにする"
+  default_prompt: "$nwiizo-domain-events で、注文の変更と出荷が競合する場面のルールを整理してください。"

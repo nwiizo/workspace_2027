@@ -1,0 +1,4 @@
+interface:
+  display_name: "Nwiizo Agent Context"
+  short_description: "エージェントが判断を誤った箇所から、毎回渡す指示と必要なときに読む資料を分ける"
+  default_prompt: "$nwiizo-agent-context で、エージェントが廃止済みの実装例を使う理由を調べ、指示と参照先を整理してください。"

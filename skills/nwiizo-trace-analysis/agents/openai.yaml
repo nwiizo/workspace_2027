@@ -1,0 +1,4 @@
+interface:
+  display_name: "Nwiizo Trace Analysis"
+  short_description: "AIの実行記録を読み、最初に期待を外れた箇所で失敗を分類して優先順位を決める"
+  default_prompt: "$nwiizo-trace-analysis で、問い合わせ対応の失敗を検索、回答、ツールの実行に切り分けて、先に直す問題を選んでください。"

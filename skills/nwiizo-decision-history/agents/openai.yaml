@@ -1,0 +1,4 @@
+interface:
+  display_name: "Nwiizo Decision History"
+  short_description: "過去の判断を根拠までたどり、前提が変わったときに見直す箇所を特定する"
+  default_prompt: "$nwiizo-decision-history で、再試行を1回に制限した理由と、上限を変えると影響を受ける処理を調べてください。"

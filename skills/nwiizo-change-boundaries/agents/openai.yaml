@@ -1,0 +1,4 @@
+interface:
+  display_name: "Nwiizo Change Boundaries"
+  short_description: "一緒に変わる業務ルールから、システムとチームの責任範囲を見直す"
+  default_prompt: "$nwiizo-change-boundaries で、配送条件を変えるたびに複数チームの調整が必要になる理由を調べ、境界の見直し案を示してください。"

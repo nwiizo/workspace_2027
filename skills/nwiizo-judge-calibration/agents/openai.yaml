@@ -1,0 +1,4 @@
+interface:
+  display_name: "Nwiizo Judge Calibration"
+  short_description: "人の判定と自動評価を照合し、見逃しと誤検出から判定器を使える範囲を決める"
+  default_prompt: "$nwiizo-judge-calibration で、人と95%一致する判定器をリリース判断に使えるか、見逃しと誤検出を分けて調べてください。"

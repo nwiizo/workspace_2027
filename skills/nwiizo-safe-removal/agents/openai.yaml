@@ -1,0 +1,4 @@
+interface:
+  display_name: "Nwiizo Safe Removal"
+  short_description: "旧機能に依存する利用者や処理を探し、段階的に廃止できる条件を決める"
+  default_prompt: "$nwiizo-safe-removal で、先週の利用がゼロだった旧 API を廃止できるか、見落としやすい依存先も含めて調べてください。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Nwiizo Agent Autonomy"
+  short_description: "誤りの検出と復旧にかかる時間から、エージェントに任せられる操作を決める"
+  default_prompt: "$nwiizo-agent-autonomy で、問い合わせ対応のどの操作をAIに任せられるか判断してください。"

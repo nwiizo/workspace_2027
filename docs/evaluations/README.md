@@ -34,6 +34,10 @@ cargo test --locked --offline --manifest-path harnesses/workspace-check/Cargo.to
 
 [pstack を使った不具合修正](pstack/README.md) では、同じ依頼を通常と Poteto Mode で各3回実行し、修正の成否、テストの順序、検出できた不具合、時間を比較しました。
 
+[スキルの使い分け](skill-selection.md) では、依頼からどの手順を選ぶかと、その手順で妥当な判断ができるかを分けて確認します。
+
+[本文あり・なしの比較](skill-comparison/README.md) には、同じ依頼への回答、事前の判定条件、修正後に別の入力で試した結果を残しています。[性能調査のプロンプト](performance-prompts.md) では、短い指示も加えて比べました。
+
 次は [add-workspace-project](../../skills/add-workspace-project/SKILL.md) を評価するための依頼例です。上の自動テストで測っている範囲を越えるので、実行結果は別に記録します。
 
 | 依頼例 | 人が確認すること | 自動で確認できること |

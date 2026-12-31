@@ -1,0 +1,4 @@
+interface:
+  display_name: "Nwiizo Conversation Eval"
+  short_description: "複数ターンの対話で訂正が残るか、利用者の目的を最後まで達成できたか検証する"
+  default_prompt: "$nwiizo-conversation-eval で、途中の希望変更を反映できるか試す会話を設計してください。"
