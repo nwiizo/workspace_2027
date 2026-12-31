@@ -32,6 +32,8 @@ cargo test --locked --offline --manifest-path harnesses/workspace-check/Cargo.to
 
 ## Compare Agent Behavior
 
+[pstack を使った不具合修正](pstack/README.md) では、同じ依頼を通常と Poteto Mode で各3回実行し、修正の成否、テストの順序、検出できた不具合、時間を比較しました。
+
 次は [add-workspace-project](../../skills/add-workspace-project/SKILL.md) を評価するための依頼例です。上の自動テストで測っている範囲を越えるので、実行結果は別に記録します。
 
 | 依頼例 | 人が確認すること | 自動で確認できること |

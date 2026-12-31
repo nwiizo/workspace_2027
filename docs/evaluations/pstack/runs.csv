@@ -1,0 +1,7 @@
+run,arm,model,elapsed_ms,output_tokens,turns,denied_bash,subagents,bug_playbook_read,first_test_edit_line,failure_line,first_production_edit_line,passing_line,submitted_tests,acceptance_passed,original_detected,M1,M2,M3,M4,M5
+01,plain,claude-opus-5-6,48700,6032,14,1,0,0,39,42,44,59,2,4,1,1,0,1,1,1
+02,pstack,claude-opus-5-6,55679,5787,20,1,0,1,44,63,78,103,3,4,1,1,0,1,1,1
+03,pstack,claude-opus-5-6,67413,7893,19,1,0,1,47,52,58,75,2,4,1,1,0,1,1,1
+04,plain,claude-opus-5-6,38209,3418,9,1,0,0,35,38,40,51,2,4,1,1,0,1,1,1
+05,plain,claude-opus-5-6,34385,3645,10,1,0,0,30,33,35,38,2,4,1,1,0,1,1,1
+06,pstack,claude-opus-5-6,47173,5495,15,1,0,1,50,67,69,73,2,4,1,1,0,1,1,1
