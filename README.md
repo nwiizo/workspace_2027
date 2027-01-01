@@ -38,7 +38,9 @@ Start with [Agent Tasks](docs/agent-tasks/README.md) to define the scope of a ta
 
 ## Adding a Project
 
-Choose a directory based on the project's main purpose. Keep its code, tests, and usage instructions together. Add one row to the directory's README using this format.
+Choose a directory based on the project's main purpose. Develop reusable tools that ship independently in their own repositories. Link each public repository under **External Repositories** in the relevant directory's README and describe what the tool does.
+
+For projects hosted here, keep the code, tests, and usage instructions together. Add one row to the directory's README using this format.
 
     | [Project name](project-directory/) | What the project does |
 

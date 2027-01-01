@@ -6,3 +6,7 @@
 | --- | --- |
 
 [追加方法](../README.md#adding-a-project)
+
+## External Repositories
+
+- [cargo-kikime](https://github.com/nwiizo/cargo-kikime) — Rust のテストを変更したときに、以前は検出できた不具合を見逃すようになっていないか調べます。
